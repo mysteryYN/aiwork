@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.env
+*.log
+uploads/
+runs/
+*.tmp
+*.pdf
+!papers/N19-1423.pdf
+!papers/D19-1410.pdf
