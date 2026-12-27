@@ -76,7 +76,7 @@ async function showMetrics(){
  '<div class="plotrow"><b>'+label+'</b><div>'+['head','rag'].map(m=>{
    const x=b[m],pct=(x[key]/x[base]*100).toFixed(1);
    return '<div class="track '+m+'"><i style="width:'+pct+'%"></i><strong>'+(m==='rag'?'检索':'开头')+'　'+x[key]+' / '+x[base]+'　'+pct+'%</strong></div>'
- }).join('')+'</div>').join('')+'<p class="plotnote">前 3 项分母为 20 道有答案题。无依据回答率指 6 道无依据题中仍作答的比例，越低越好。通过要求页码正确且答案匹配关键词，或无依据时拒答。数据来自仓库 results。</p>';
+ }).join('')+'</div></div>').join('')+'<p class="plotnote">前 3 项分母为 20 道有答案题。无依据回答率指 6 道无依据题中仍作答的比例，越低越好。通过要求页码正确且答案匹配关键词，或无依据时拒答。数据来自仓库 results。</p>';
  const filter=$('filter').value;
  $('detail').innerHTML=metrics.cases.map(c=>{
    const rows=metrics.scores.filter(r=>r.id===c.id), rag=rows.find(r=>r.mode==='rag');

@@ -1,0 +1,1 @@
+{"digest":"359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7","model":"qwen3:4b","python":"3.13.13","ollama":{"version":"0.40.22"},"options":{"temperature":0,"seed":42,"num_predict":480,"num_ctx":4096},"think":false}
