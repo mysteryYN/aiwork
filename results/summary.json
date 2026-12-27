@@ -31,14 +31,13 @@
       "S10"
     ],
     "input_tokens": 19011,
-    "output_tokens": 3955,
-    "mean_s": 2.043,
+    "output_tokens": 4152,
+    "mean_s": 2.313,
     "reasons": {
-      "回答中的英文术语无法在引文中核实": 6,
+      "回答中的英文术语无法在引文中核实": 8,
       "模型复述了问题": 4,
       "回答中有数字无法在引文中核实": 5,
-      "候选段落未提供直接依据": 8,
-      "引文未通过逐字匹配": 2
+      "候选段落未提供直接依据": 8
     }
   },
   "rag": {
@@ -50,7 +49,7 @@
     "supported_keyword": 11,
     "unsupported_answers": 1,
     "success": 16,
-    "positive_refusals": 8,
+    "positive_refusals": 9,
     "failed": [
       "B01",
       "B03",
@@ -63,14 +62,15 @@
       "S09",
       "S12"
     ],
-    "input_tokens": 24091,
-    "output_tokens": 2679,
-    "mean_s": 1.546,
+    "input_tokens": 24092,
+    "output_tokens": 2719,
+    "mean_s": 1.795,
     "reasons": {
       "回答中的英文术语无法在引文中核实": 3,
       "回答中有数字无法在引文中核实": 2,
       "模型复述了问题": 4,
       "引文未通过相关性复核": 3,
+      "问题要求次数，回答只给出了时长": 1,
       "引文未通过逐字匹配": 1
     }
   }

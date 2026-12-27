@@ -44,11 +44,21 @@ REVIEW = """你要判断简答题是否答对。请先写出引文中与问题�
 示例：问题：批量是多少？ 引文：We set batch size to 128. 待核答案：128 输出：{"fact":"批量为128","supported":true}"""
 
 
+def wrong_unit(question, answer):
+    """Reject a time-only answer when the user explicitly requested a count."""
+    asks_count = re.search(r"(?:多少次|几次|次数|how many times|how many (?:inferences|calls))", question, re.I)
+    duration = re.search(r"\d\s*(?:小时|分钟|毫秒|秒|天|hours?|minutes?|seconds?|days?)", answer, re.I)
+    count = re.search(r"次|\binferences?\b|\bcalls?\b|\btimes\b", answer, re.I)
+    return bool(asks_count and duration and not count)
+
+
 def validate(trace, hits, question):
     result = check(trace["raw"], hits)
     if result["page"] is None:
         return result
-    if result["answer"].rstrip("？?。") == question.rstrip("？?。") or result["answer"].endswith(("?", "？")):
+    if wrong_unit(question, result["answer"]):
+        reason = "问题要求次数，回答只给出了时长"
+    elif result["answer"].rstrip("？?。") == question.rstrip("？?。") or result["answer"].endswith(("?", "？")):
         reason = "模型复述了问题"
     else:
         try:

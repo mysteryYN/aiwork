@@ -49,6 +49,12 @@ class PaperTests(unittest.TestCase):
         self.assertIsNone(qa.validate({"raw":raw}, hits, "词表多大")["page"])
         self.assertIsNone(qa.validate({"raw":raw,"review":'{"supported":false}'}, hits, "词表多大")["page"])
 
+    def test_unit(self):
+        self.assertTrue(qa.wrong_unit("需要多少次推理？", "约65小时"))
+        self.assertFalse(qa.wrong_unit("需要多少次推理？", "5000万次"))
+        self.assertFalse(qa.wrong_unit("总耗时是多少？", "约65小时"))
+        self.assertFalse(qa.wrong_unit("次数和耗时？", "50次，2小时"))
+
     def test_labels(self):
         cases = read(ROOT/"cases.jsonl")
         self.assertEqual(len({x["id"] for x in cases}), 26)
