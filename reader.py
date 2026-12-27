@@ -24,7 +24,7 @@ GLOSSARY = {
     "距离": "distance", "三元组": "triplets triplet", "损失": "loss", "测试": "test",
     "相似": "similarity similar", "速度": "speed", "耗时": "time", "提升": "improvement",
     "推理": "inference", "相关系数": "correlation", "评价": "evaluation",
-    "准确率": "accuracy", "摘要": "abstract", "作者": "university",
+    "准确率": "accuracy", "摘要": "abstract",
     "结论": "conclusion", "局限": "limitations", "回归": "regression",
     "维基百科": "wikipedia", "分类": "classification", "表格": "table"
 }

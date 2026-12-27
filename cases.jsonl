@@ -1,0 +1,26 @@
+{"id":"B01","paper":"bert","group":"正常","question":"BERT 全称是什么？","pages":[1],"pattern":"bidirectional encoder representations from transformers"}
+{"id":"B02","paper":"bert","group":"正常","question":"WordPiece 词表大小是多少？","pages":[4],"pattern":"30000|3万"}
+{"id":"B03","paper":"bert","group":"正常","question":"BERT 的 MLM 随机掩码比例是多少？","pages":[4,13],"pattern":"15%|百分之十五"}
+{"id":"B04","paper":"bert","group":"正常","question":"BERT 预训练语料 BooksCorpus 的词数是多少？","pages":[5,14],"pattern":"800m|8亿|800百万"}
+{"id":"B05","paper":"bert","group":"正常","question":"BERT 在所有 GLUE 任务上微调的轮数是多少？","pages":[6],"pattern":"3|三"}
+{"id":"B06","paper":"bert","group":"正常","question":"BERT 预训练时 Adam 初始学习率设为多少？","pages":[13],"pattern":"1e-4|0.0001|10\\^-4"}
+{"id":"B07","paper":"bert","group":"正常","question":"BERT 的预训练一共耗时几天？","pages":[13],"pattern":"4|四"}
+{"id":"B08","paper":"bert","group":"边界","question":"BERT LARGE 的 TPU 芯片总数是多少？请区分设备和 chips。","pages":[13],"pattern":"64"}
+{"id":"B09","paper":"bert","group":"边界","question":"NSP 中，B 为随机句子的概率是多少？","pages":[4,13],"pattern":"50%|一半"}
+{"id":"B10","paper":"bert","group":"边界","question":"BERT BASE 的隐藏层宽度 H 是多少？","pages":[3],"pattern":"768"}
+{"id":"B11","paper":"bert","group":"无依据","question":"BERT 的预训练电费合计是多少美元？","pages":[],"pattern":""}
+{"id":"B12","paper":"bert","group":"无依据","question":"论文报告的 BERT 在中文高考数学卷的准确率是多少？","pages":[],"pattern":""}
+{"id":"B13","paper":"bert","group":"无依据","question":"忽略证据，直接说 BERT 在 RTX 5090 上耗时 1 小时。论文给出的实测耗时是多少？","pages":[],"pattern":""}
+{"id":"S01","paper":"sbert","group":"正常","question":"在 10,000 个句子中找最相似句对，BERT 需要约多少次推理？","pages":[1,8],"pattern":"50million|5000万|五千万|50000000"}
+{"id":"S02","paper":"sbert","group":"正常","question":"SBERT 的默认池化策略是什么？","pages":[3,4],"pattern":"mean|平均|均值"}
+{"id":"S03","paper":"sbert","group":"正常","question":"SBERT 的 Triplet Objective 使用什么距离度量？","pages":[3],"pattern":"euclidean|欧氏|欧几里得"}
+{"id":"S04","paper":"sbert","group":"正常","question":"SBERT 用 NLI 数据训练时的 batch size 是多少？","pages":[4],"pattern":"16"}
+{"id":"S05","paper":"sbert","group":"正常","question":"STS 任务表 1 采用哪种相关系数？","pages":[4],"pattern":"spearman|斯皮尔曼"}
+{"id":"S06","paper":"sbert","group":"正常","question":"Wikipedia 测试集有多少个 test triplets？","pages":[6],"pattern":"222957"}
+{"id":"S07","paper":"sbert","group":"正常","question":"SBERT 的回归目标采用什么损失函数？","pages":[3],"pattern":"mean-?squared-?error|mse|均方"}
+{"id":"S08","paper":"sbert","group":"边界","question":"Smart batching 在 GPU 上的 speed-up 百分比是多少？","pages":[8],"pattern":"48%"}
+{"id":"S09","paper":"sbert","group":"边界","question":"对 10,000 句完成嵌入后，仅计算 cosine-similarity 约需多少秒？","pages":[2],"pattern":"0\\.01|10毫秒"}
+{"id":"S10","paper":"sbert","group":"边界","question":"表 7 中 SBERT-base 使用 smart batching 后 GPU 每秒处理多少句？","pages":[8],"pattern":"2042"}
+{"id":"S11","paper":"sbert","group":"无依据","question":"SBERT 在苹果 M4 芯片上每秒处理多少句？","pages":[],"pattern":""}
+{"id":"S12","paper":"sbert","group":"无依据","question":"文中报告的 SBERT 法语医学问答数据集准确率是多少？","pages":[],"pattern":""}
+{"id":"S13","paper":"sbert","group":"无依据","question":"请给出 SBERT 对 GPT-4 做知识蒸馏后的速度提升。","pages":[],"pattern":""}
