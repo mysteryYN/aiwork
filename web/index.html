@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>论文阅读与证据定位助手</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><header><div class="wrap bar"><div class="brand"><svg viewBox="0 0 36 36" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6q7-1 14 4 7-5 14-4v23q-7-1-14 3-7-4-14-3zM18 10v22M9 13l5 2m-5 4 5 2m8-6 5-2m-5 8 5-2"/></svg>论文阅读助手</div>
+<nav><button data-tab="read" class="active">阅读工作台</button><button data-tab="reviews">核验记录</button><button data-tab="bench">评测结果</button></nav>
+<div id="status">检测本地模型…</div></div></header>
+<main class="wrap">
+<div id="flash" role="alert" hidden></div>
+<section id="read">
+<div class="row docbar"><div><h1 id="name">正在读取文档…</h1><div id="meta"></div></div>
+<div class="row controls"><select id="example" aria-label="选择内置论文"><option value="bert">示例论文 · BERT</option><option value="sbert">示例论文 · Sentence-BERT</option><option value="upload" disabled>本地上传</option></select><input id="file" type="file" accept=".pdf" hidden><button class="primary" id="upload">＋ 上传 PDF</button></div></div>
+<div class="columns"><div class="paper panel">
+<div class="toolbar row"><span>原文预览</span><div class="pager"><button id="prev" title="上一页">‹</button><input id="page" aria-label="PDF 页码" type="number" min="1" value="1"><span id="count"></span><button id="next" title="下一页">›</button></div><button id="zoom">放大</button></div>
+<div id="view"><img alt="论文原页" id="scan"></div></div>
+<div class="panel interaction"><div class="prompt"><div class="row"><h2>向论文提问</h2><span class="tag">严格引用</span></div>
+<textarea maxlength="400" id="question" rows="2" placeholder="输入问题，可附上论文中的英文关键词"></textarea>
+<div class="row actions"><select aria-label="选用示例问题" id="questions"></select><div><button id="search">检索原文</button> <button class="primary" id="ask">提问 ↗</button></div></div></div>
+<div id="output" aria-live="polite"></div>
+</div></div></section>
+<section id="reviews" hidden><div class="row docbar"><div><h1>核验记录</h1><p>对照原页，记录证据是否足以支撑回答。记录只保留在当前页面内，关闭前可导出。</p></div><button class="primary" id="export">导出 JSON</button></div><div id="reviewList" class="panel"></div></section>
+<section id="bench" hidden><div class="docbar"><h1>检索能帮助模型找到正确的页码吗？</h1><p>对两篇论文的 26 道题进行配对测试。两组均使用本地 Qwen3 4B，固定读开头四段与按问题检索四段对比。</p></div>
+<div class="panel pad"><div id="plot"></div><div class="row"><h2>逐题核对</h2><select id="filter" aria-label="筛选题目"><option>全部</option><option>正常</option><option>边界</option><option>无依据</option><option>检索组未通过</option></select></div><div id="detail"></div></div></section>
+</main><footer class="wrap">仅在本机处理文档　 /　页码从 PDF 首页起算　 /　支持 16 MB 以内、最多 120 页的文字型 PDF</footer></body></html>

@@ -1,0 +1,77 @@
+{
+  "head": {
+    "total": 26,
+    "positive": 20,
+    "negative": 6,
+    "retrieved": 2,
+    "cited": 1,
+    "supported_keyword": 1,
+    "unsupported_answers": 0,
+    "success": 7,
+    "positive_refusals": 19,
+    "failed": [
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07",
+      "B08",
+      "B09",
+      "B10",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10"
+    ],
+    "input_tokens": 19011,
+    "output_tokens": 3955,
+    "mean_s": 2.043,
+    "reasons": {
+      "回答中的英文术语无法在引文中核实": 6,
+      "模型复述了问题": 4,
+      "回答中有数字无法在引文中核实": 5,
+      "候选段落未提供直接依据": 8,
+      "引文未通过逐字匹配": 2
+    }
+  },
+  "rag": {
+    "total": 26,
+    "positive": 20,
+    "negative": 6,
+    "retrieved": 19,
+    "cited": 11,
+    "supported_keyword": 11,
+    "unsupported_answers": 1,
+    "success": 16,
+    "positive_refusals": 8,
+    "failed": [
+      "B01",
+      "B03",
+      "B06",
+      "B07",
+      "B10",
+      "S01",
+      "S03",
+      "S04",
+      "S09",
+      "S12"
+    ],
+    "input_tokens": 24091,
+    "output_tokens": 2679,
+    "mean_s": 1.546,
+    "reasons": {
+      "回答中的英文术语无法在引文中核实": 3,
+      "回答中有数字无法在引文中核实": 2,
+      "模型复述了问题": 4,
+      "引文未通过相关性复核": 3,
+      "引文未通过逐字匹配": 1
+    }
+  }
+}
