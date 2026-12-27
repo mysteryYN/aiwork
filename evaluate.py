@@ -8,7 +8,7 @@ import re
 import statistics
 
 import model
-from qa import ask, check
+from qa import ask, validate
 from reader import ROOT, Paper, PAPERS, clean
 
 MODES = ("head", "rag")
@@ -23,7 +23,7 @@ def encode(data):
 
 
 def grade(case, trace, hits):
-    result = check(trace["raw"], hits)
+    result = validate(trace, hits, case["question"])
     answer = re.sub(r"[\s,，]", "", clean(result["answer"]).casefold().replace("−", "-"))
     found = any(h["page"] in case["pages"] for h in hits)
     cited = result["page"] in case["pages"]
